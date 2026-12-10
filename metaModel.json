@@ -15503,7 +15503,7 @@
 				{
 					"name": "Merge",
 					"value": 2,
-					"documentation": "The value from the item will be merged with the default.\n\nThe specific rules for mergeing values are defined against each field\nthat supports merging."
+					"documentation": "The value from the item will be merged with the default.\n\nThe specific rules for merging values are defined against each field\nthat supports merging."
 				}
 			],
 			"documentation": "Defines how values from a set of defaults and an individual item will be\nmerged.\n\n@since 3.18.0",

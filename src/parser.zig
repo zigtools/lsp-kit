@@ -90,7 +90,7 @@ test UnionParser {
 
         try expectParseEqual(U, U{ .foo = .{} }, "{}");
         try expectParseEqual(U, U{ .bar = .{ .member = 5 } }, "{\"member\": 5}");
-        try expectParseEqual(U, error.UnexpectedToken, "{\"mumber\": 5}");
+        try expectParseEqual(U, error.UnexpectedToken, "{\"member\": 5}");
         try expectParseEqual(U, error.UnexpectedToken, "true");
         try expectParseEqual(U, error.UnexpectedToken, "null");
     }
